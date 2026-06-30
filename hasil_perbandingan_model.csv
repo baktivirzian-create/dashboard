@@ -1,0 +1,5 @@
+Metrik,Tanpa SMOTE,Dengan SMOTE,Selisih (SMOTE - No SMOTE)
+Akurasi,0.9212,0.9041,-0.0171
+Presisi,0.923,0.9138,-0.0092
+Recall,0.9212,0.9041,-0.0171
+F1-Score,0.9218,0.9061,-0.0157
